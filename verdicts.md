@@ -1,9 +1,8 @@
-# Instagram planner verdicts
+# LinkedIn engage verdicts
 
-What the author picked, cut and said, newest at the bottom. The next slate starts from here.
+What the author did with the drafts, newest at the bottom. Fill it from the `feedback` block of each fetch (each earlier draft against what the author actually posted), from `scripts/page_feedback.py` and from anything the author says about a comment. Read it before drafting; a pattern seen twice becomes a rule in [comment-voice.md](comment-voice.md). The author's edits are the strongest voice signal there is.
 
-Each entry: the date, the slate or piece, what was picked or cut and why, in the author's words where possible, and later the measured result against their own median.
+A run where the author posted nothing at all is a missed window, not a verdict on the drafts.
 
-## Starting point
-
-- No measured Instagram result per format yet. The default week (4 talking, 3 non-talking, 2 carousels) is a starting point, not evidence.
+| Date | Comment on | Verdict | What it teaches |
+|---|---|---|---|
