@@ -1,4 +1,4 @@
 interface:
-  display_name: "Content Review"
-  short_description: "Review content outcomes and improve the next cycle"
-  default_prompt: "Use $content-review to review my recent YouTube content, identify the strongest evidence-backed improvement, and propose the next experiment."
+  display_name: "LinkedIn Article Adapter"
+  short_description: "Adapt X Articles for LinkedIn with a new cover and ordered assets"
+  default_prompt: "Use $linkedin-article-adapter to turn my finished X Article into a LinkedIn article handoff with a recomposed cover, ordered images and share copy in an upload folder."

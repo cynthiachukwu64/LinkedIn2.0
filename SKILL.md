@@ -1,149 +1,97 @@
 ---
-name: content-waterfall
-description: Run a weekly content waterfall: find the idea of the week from what is hot on YouTube, X and LinkedIn, make 1 or 2 long videos, grow each video's 3 roots into a newsletter, an X Article, posts and short-form on every platform, ship the week and turn the engagers into conversations. Use when the author gives the idea of the week, wants posts or a newsletter from a video, hands over a recording or YouTube link, or asks to repurpose. Orchestrates the stage skills.
+name: linkedin-copywriter
+description: Draft or edit one LinkedIn post using the author's context, best-performing posts, factual sources and intended funnel job, structured to skim and run through a slop pass before delivery.
 ---
 
-Workspace: all context paths below (identity, audience, strategy, voice, brand, raw, output, index, log, workspace preferences and context scripts) resolve from `context/` in the kit root. Read both the root `AGENTS.md` and `context/AGENTS.md`. Skill-local `references/` resolve from this skill directory.
+Workspace: all context paths below (identity, audience, strategy, voice, brand, raw, output, index, log, workspace preferences and context scripts) resolve from `context/` in the kit root. Read both the root `AGENTS.md` and `context/AGENTS.md`. Skill-local `references/` and flowchart `scripts/` resolve from this skill directory.
 
-# Content waterfall
 
-1 idea a week becomes 1 or 2 long videos, and everything else flows down from them. A common pair is a tutorial and a story video (a vlog or behind-the-scenes episode); each video is its own trunk. Plan the week from the videos down, never channel by channel. The idea is the most important piece, so it gets its own stage. Each live video is a trunk, 3 roots grow from it in parallel, idea posts fill open slots after the release week, and the people who engage become conversations. The full walkthrough is on YouTube: https://www.youtube.com/watch?v=8z_GiPtnO80. The map is `assets/content-waterfall.excalidraw` in the kit root; the guide is `guides/content-waterfall.md`.
+# Write a LinkedIn post
 
-This skill is the operating order. Each stage has its own skill; use it, do not redo its work here.
+Read `AGENTS.md`, `index.md`, relevant identity and audience pages, `identity/proof.md`, `voice/linkedin-voice.md`, `voice/formats.md` and the selected pillar/funnel context. Read the full source behind the central claim.
 
-## The stages at a glance
+Drafts sound like a bot when the only voice input is a style guide. If the context holds the author's verbatim words (calls, DMs, voice notes, past posts), a story bank (`identity/backstory.md`, "Stories to tell") or a page on what performs on their account, read the relevant parts too. A story the author has not told in public needs their yes before it goes into copy.
 
-| Stage | What happens | Output | The author decides |
-|---|---|---|---|
-| 0 Idea | Scan what is hot on YouTube, X and LinkedIn, add last week's signals | A slate of 3 to 5 ideas with proof of heat | The pick |
-| 1 Brief | Packaging first, then the brief and a video outline | 1 brief page (`references/brief-template.md`) | Release date; their verdict when the video is a review |
-| 2 Board | The big post as the video card only; sub-posts planned while the video is made | 1 card, its sub-posts added later, or a dated plan in chat | Nothing, unless a date collides |
-| 3 Record | The author records from the outline | Raw recording | Everything on camera |
-| 4 Package | Cut, transcript, titles, description, thumbnail, upload | The live YouTube video | Title and thumbnail pick; the upload |
-| 5 Draft | Root by root, newsletter first; mine the transcript for idea posts | Copy in each sub-post | Edits; which ideas stand on their own |
-| 6 Schedule | Queue each piece on its date | Scheduled posts, a newsletter draft | Go for anything that publishes or sends |
-| 7 Convert | Engagers into conversations | Signals, qualified people, delivered resources, DM drafts | Every send that is not already granted |
-| 8 Close | Review what shipped, rank the winners, collect questions | Results in the brief, next idea | The next idea; what doubles down |
+For a new draft, read 2 full posts by the author chosen for a similar job, preferably from their best performers (for example the posts that reached a multiple of their median impressions). Those posts set the target shape; older or average posts are a weaker anchor. For an edit, the user's wording is the primary voice anchor.
 
-Enter where the work is. A raw recording starts at stage 4 and a YouTube link at stage 5, but create the big post first if it is missing. Before the cut, the video's card must hold its title and thumbnail research; if it does not, start that research first (in background agents when available), then edit.
+Precedence: the author's current instructions and edits, the supplied draft, their recent best posts and calibrated voice guide, older examples, generic copywriting advice. Never let a creator template overrule the author's wording or actual facts.
 
-## Standing rules
+## Check the current stance
 
-- The idea is the author's. The slate proposes 3 to 5 ideas with proof of heat; the author picks. Never pick or invent the idea of the week for them; sharpen the one they pick.
-- Truth over packaging: every title, thumbnail and newsletter claim must be shown in the video. Numbers come only from `identity/proof.md`; drop planned numbers the video does not show.
-- Write in the author's voice (`voice/linkedin-voice.md`). Check the whole draft for generic AI phrasing before the author sees it, not only the lines they flagged. When the author calls a line generic or AI-sounding, rewrite the section from their own words instead of patching it.
-- Act on small feedback immediately and show the result; do not ask again.
-- Link videos with the full `https://www.youtube.com/watch?v=<id>` URL. Never a shortener: link shorteners trip spam and phishing filters.
-- Every link to the author's own site carries UTM parameters: source = the platform (`linkedin`, `x`, `youtube`, `newsletter`), campaign = 1 short slug per waterfall, the same on every platform. Record the slug in the brief so signups can be traced back to the week.
-- 1 big post per video with dated sub-posts, not a board full of separate cards. Every sub-post has a status, platform and date.
-- Date everything from the video's release day (D). The newsletter and the X Article go out on D with the main video; posts follow.
-- Short-form is personal storytelling at volume. Shorts, reels and clips document the author's journey toward a goal they have made public, through vlogs, live breakdowns, podcasts and short check-ins; tips are the minority. Mine the week for episodes: the brief notes what happened toward the goal, and the close records which story shorts worked. Short video copy for each platform comes from `shortform-platform-copy`.
-- Instagram is planned in its own session with `instagram-planner`: it checks that talking reels, non-talking reels and carousels are all covered in the week, picks the sub-format per idea and writes each brief with the hook, the beats and the shot list. The waterfall hands it the week's videos as sources.
-- Drafting is not publishing. Nothing is sent, scheduled or posted without the author's go.
+Before drafting on a topic, read what the author published about it in the last few weeks. Build on it or name the change ("Yesterday I said I don't get the hype. Here is what changed."). Never let a new hook silently contradict a public stance from days ago; tell the author when their brief does.
 
-## The system: 1 trunk, 3 roots
+## Find the post
 
-| Part | What it reuses | Pieces | Funnel job |
-|---|---|---|---|
-| Trunk | The live video: the file, the argument, the transcript. Customer wins feed it too | The YouTube video | |
-| Root 1, the file | The video itself | LinkedIn video, X video: the native upload | Reach |
-| Root 2, the argument | The newsletter's argument | Newsletter, X Article, lesson post, resource post | Belief; the resource post is Signup |
-| Root 3, the transcript | Ideas that stand on their own | Chapter post, graphic, proof post, opinion post, micro posts, short-form episodes | Reach, or Belief for graphic and proof |
+Identify one useful point, its source, the intended reader and the post's job. Work from the supplied brief and existing context; ask for missing information only when it would change the substance. Do not invent a milestone, anecdote, number, customer quote or feeling to make an idea interesting. When something is missing, narrow the claim or flag the gap.
 
-With 2 videos a week, split the roots by video: the tutorial feeds the newsletter, the X Article, the LinkedIn video and lesson post and 2 to 3 reels; the story video feeds the storytelling reels, a building-in-public thread on X and 1 or 2 LinkedIn posts.
+Structure before sentences: a post that is easy to skim is easy to read. Pick 1 spine for the shape (descending, ascending, ranked, countdown or flat) and mix at most 2 devices; blending spines is the most common structural failure. Then run a skim test: line 1, the list heads and the last line alone must carry the argument. If they do not, re-pick the structure before editing sentences.
 
-Timing from D: the video, newsletter, X Article and X video on D; the LinkedIn video and lesson that week; the resource post on D+7. Idea posts fill open slots after that; the rest waits in a backlog. Winners get reposted on the other platform at the close.
+Choose the shape the material supports: a sequence for a process, a story for a real change, evidence for a claim, a comparison for a decision, or a resource. Do not force a spine the material does not support, a fixed list length or a long-post default.
 
-Platform jobs: YouTube is the library, the newsletter the list you own, X the builders, LinkedIn the buyers. The funnel job (Reach, Belief, Signup) is a writing decision per piece, set before drafting; it decides the hook and the ask.
+## Moves that tend to perform
 
-## Stage 0: Find the idea
+Use the ones the material supports; check them against the author's own best posts.
 
-| Scan | Tools | What to bring back |
-|---|---|---|
-| Your signals | Last week's close and `content-review` result: winners, the best questions from the comments, customer wins and calls | What already worked for this audience |
-| YouTube | `youtube-video-research` gate 1 (depth-first scan of the niche, gap probes), then the vidIQ plugin if installed | Scored ideas: a wave that is hot right now, applied to the outcome the audience buys, while the angle is still open |
-| X | X Radar (X Premium) on your keywords, X search through `x-research`, the viral lane of `x-planner` | Posts going viral in the niche |
-| LinkedIn | By hand: scroll the creators you follow, LinkedIn search, saved posts | Outlier posts, with their hooks |
+- Give the reader a system to copy: a framework, org chart, architecture, stack or list with a name and a number, shown in full on the visual.
+- Line 1 is a big claim or result, short (under about 55 characters); line 2 says what follows or proves it.
+- Always 1 empty line between line 1 (the hook) and line 2 (the re-hook), never the 2 lines stacked.
+- 1 belief line for the why ("Your outputs are only as good as your inputs.").
+- Each step names the tool or person doing the work; `1)` sections with `→` items, or `[1]` layers. Generic steps flop.
+- 1 honest line beside the claim ("Big words, I know. Here is what I mean.") and 1 contrast number when a real one exists.
+- End by handing something over: the link in the comments, the graphic's instructions, a DM, or 1 real question.
+- An event, launch, partnership or milestone gets a copyable system inside it; on its own it tends to underperform.
+- Keep the author's own texture (their shorthand and casual phrasing). Never add slang, typos, a self-roast or profanity they do not use.
 
-The slate: 3 to 5 ideas, each with its proof of heat (the outlier or the numbers), the pillar from `strategy/pillars.md`, the funnel job and the receipt the author can show on camera. Only ideas that pass the `youtube-video-research` scorecard go on the slate as video candidates. When the author's channel has a track record, check each video candidate against what their own past videos show works; topics that stalled on YouTube can still feed LinkedIn and X. Prefer ideas with more demand than supply. Content only about what the author finds interesting is the most common miss.
+## Line breaks
 
-## Stage 1: Brief
+- Intro and story: every sentence is its own paragraph with an empty line after it, never 2 prose lines stacked.
+- A section header (`1) The first hook`) or a question header ("Why broader?") gets an empty line after it.
+- The `→` items under a header stay stacked, with no empty lines between them.
+- An explanation of 3 or 4 short lines may stack; its conclusion line stands alone after an empty line.
 
-1. Take the picked idea in the author's words. Choose 1 pillar and 1 funnel stage; ground in `identity/positioning.md`, `audience/ideal-follower.md` and the voice guide. When a real event supports the idea, capture it first (`capture-context`, `templates/context-interview.md`): the situation, the stakes, the author's actual decision or reaction, the outcome and what is still uncertain. Keep a concrete reader gift; do not invent drama or replace a useful practical explanation with a story.
-2. Stance check: read what the author published on the topic recently. The video builds on it or names the change.
-3. Facts: check every product, model or market claim at its source and date it.
-4. Worked example and resource: prefer what the author can show on screen and what already exists. The resource is usually an existing kit, not a new build.
-5. Packaging first: 2 titles (`youtube-title-outlier-packaging`) and 2 thumbnail directions (`youtube-thumbnail`) before the outline, each structure validated outside the niche (`youtube-video-research` gate 2) and marked validated in the packaging library; a worn structure stays out. The outline has to deliver that promise; the final pick waits for the cut.
-6. Outline: the first 60 seconds scripted word for word (`youtube-video-research` gate 3), then chapters with what is on screen and which claim each makes deliverable. 1 chapter answers 1 buyer objection, so it can be sent as an answer in a DM later. Use `youtube-script` when a full script helps.
-7. Check for work already under way: title, thumbnail or research work for the same video from an earlier session. Link it; do not redo it.
-8. Write the brief from `references/brief-template.md`.
+## Draft or edit
 
-Ask the author only what they alone know: the release date and their verdict. Decide the rest and list it under open decisions.
+- Find the real friction: what the author expected versus what happened, a costly mistake, a decision, a change in the work, or a specific reader problem. A simple useful explanation does not need a dramatic reversal. Use the audience's own phrasing and objections from `audience/ideal-follower.md`.
+- For a firsthand story, stay with the real decision or unresolved situation long enough for the reader to understand the stakes: what the author thought or felt (if supplied), what they tried, what happened and what remains uncertain. Let the lesson emerge from that experience. Do not invent dialogue or feelings or turn every story into a confession.
+- When a sprint or launch is the point, get to what the author wants to ship or achieve early. The backstory explains the work; it does not delay it.
+- Select details for what they add, not because they are concrete. Keep the ones that explain the action or feeling; cut those that only illustrate an already clear point. Technical explanations still need the specifics that make them useful.
+- Give the author's own emotional perspective room when they supply it, in their terms, instead of replacing it with a generic moral.
+- Keep an explicitly approved hook verbatim unless the author asks to revise it. A request for a new body does not reopen the hook.
+- For the opening pass, follow [linkedin-hook-writer](../linkedin-hook-writer/SKILL.md). It owns the character budgets, hook selection and counter.
 
-## Stage 2: Board
+**From an X post.** When the author supplies a final X post as the source or as the correction for a LinkedIn draft, treat its idea selection and sequence as the brief: result, proof, formula, build promise. Add only 1 short causal layer LinkedIn needs (why the formula works, or what the attached video contains) and stop before it becomes a tutorial. Keep a stronger direct hook and deliberate repetition. Clean accidental grammar unless the author asks to keep the wording, and keep each metric's scope and period accurate.
 
-Query the board for the dates around the release and for cards on the same topic first; reuse a card that exists and flag duplicates instead of creating a second one. With Notion configured (`guides/notion.md`, `strategy/notion-schema.md`): 1 big post for each video, each piece a sub-post linked to it with a status, platform and date. Without Notion, return the dated plan in chat and keep it in the brief.
+**From a long source.** Select one argument rather than compressing the whole source into a post. In a content waterfall, reuse the approved newsletter argument instead of re-deriving it from the transcript.
 
-A new video card starts as the video card only, with its status set to in progress. Plan the sub-posts below while the video is being made, not when the card is created.
+## Edit for substance
 
-Default sub-posts from release day D:
+Check that each paragraph adds a fact, a reason, a step or a real feeling. Cut generic praise, unsupported superlatives, repeated morals, empty transitions and slogan-like conclusions. Keep necessary explanations and the caveat beside the claim. Read the full paragraphs, not just the punchlines, to check that the causal logic holds.
 
-| Day | Piece | Platform | Root, job | Skill |
-|---|---|---|---|---|
-| D | The video (the big post) | YouTube | Trunk | stage 4 |
-| D | Newsletter | Newsletter | Root 2, Belief | `newsletter-writer` |
-| D | X Article | X | Root 2, Belief | `x-article-writer` |
-| D | The video is live | X | Root 1, Reach | `x-article-writer` (the video post) |
-| Author's pick | The video, native | LinkedIn | Root 1, Reach | `linkedin-copywriter` |
-| That week's slot | The lesson | LinkedIn | Root 2, Belief | `linkedin-copywriter` |
-| D+7 | The resource post | LinkedIn | Root 2, Signup: the keyword steps sit on the graphic; the text only says to follow them | `linkedin-copywriter`, `lead-magnet-delivery` |
-| Open slots | 1 or 2 idea posts after the harvest | LinkedIn | Root 3 | `linkedin-copywriter` |
+Check every factual claim, quote, date and number against its source and public-use status in `identity/proof.md`. Keep reported results, targets, predictions and illustrative examples distinct. Use a CTA only when it fits the funnel job and a real available offer.
 
-Create everything else only when it is picked: micro posts, chapter threads, reposts of winners. That keeps the card near 8 sub-posts, not 30. Other X posts are planned with the author in `x-planner`, which can still pick an angle from the video if it stands on its own. The LinkedIn lesson post is that pillar's post for the week, so `week-posts` drafts only the other pillars.
+Links: resource and video links go in the first comment and the post says so. A link to the author's own site carries UTM parameters (source `linkedin`, 1 campaign slug per piece or waterfall); other links stay clean. Link videos with the full `https://www.youtube.com/watch?v=<id>` URL, never a shortener.
 
-## Stage 3: Record
+A lead-magnet post never writes "comment X for Y" in the text. The graphic carries the steps (for example Connect, Comment KEYWORD); the text only points to them ("follow the instructions in the post"). Delivery runs through `lead-magnet-delivery`.
 
-The author records from the outline. Remind them: a clean screen, accounts that are safe to show, no client data on screen, 1 dry run.
+**Tagging.** Tag who the post names. A post about the author's work with a customer or partner tags the author's company page, the other company's page and each named person. Tag each person or company once, at first mention; later mentions stay plain unless the author wants their own company tagged at every mention. Name the company with the person at first mention ("@person from @company chose @your-company"), not paragraphs later. Verify every handle before queuing (OXYGEN Publishing can resolve mentions; see `oxygen-linkedin-marketing`). Guessed `firstname-lastname` handles often fail because profiles carry a suffix: ask for the profile URL instead.
 
-## Stage 4: Package
+For revisions, address the requested changes first and preserve the user's facts and meaningful phrasing. Remove the smallest amount needed to fix repetition and ordering before rewriting whole paragraphs.
 
-| # | Step | Skill | Done when |
-|---|---|---|---|
-| 1 | Cut | `talking-head-video-cut`, or `longform-edit` for a designed intro | Screen demos keep everything from the first word of the final complete take to just after the sign-off; only false starts and the tail go; QA passed |
-| 2 | Final-cut transcript | `video-use` transcription | Chapter times come from the final cut, not the raw file |
-| 3 | Promise check, title A/B | `youtube-title-outlier-packaging` | Both titles deliverable from the cut; if not, repackage |
-| 4 | Description and chapters | `youtube-description` | Paste-ready block |
-| 5 | Thumbnail | `youtube-thumbnail` | Checked at 1280 x 720 and 320 x 180 |
-| 6 | Upload | The author, or `youtube-publisher` on request | The YouTube video ID; private first |
+## Slop pass
 
-File the title and thumbnail research on the video's own card, never on a LinkedIn or X sibling, and render the thumbnails once it is in. Package the honest verdict: an experiment plus its verdict is a strong title structure for a review. If the platform asks for an identity confirmation an agent cannot pass, the author uploads from a prepared folder (the video, both thumbnails, an upload note with title, description and chapters). Record the video URL in the brief once it exists.
+Before showing any draft, run the whole draft (not only flagged lines) through a slop pass and through anything listed under "Edits and rejected drafts" in `voice/linkedin-voice.md`:
 
-## Stage 5: Draft
+- No "Everyone is doing X. Almost nobody says Y." opener, bold-label bullets, stock labels or a benefit sentence after every item.
+- No closing moral, `TAKEAWAY`, signature or automatic question.
+- No em dashes, Unicode fake bold, Markdown emphasis or hashtags in the post.
+- When the author flags a line as slop, replace it with their suggested words or a plain fact, not a new slogan.
 
-Write the newsletter first with `newsletter-writer`; it is the approved argument every other piece reuses. Then the X Article from the newsletter, the X video post, then the LinkedIn posts. Do not re-derive the argument from the transcript for each piece. Run LinkedIn copy through `linkedin-copywriter` and `linkedin-hook-writer`. On LinkedIn, links go in the first comment and the post says so.
+## Deliver or save
 
-Root 3, the harvest: read the final-cut transcript and tag every idea by type: chapter, framework, proof moment, strong claim, line, receipt, take, story beat. Ask of each: does it stand on its own without the video? Yes: a chapter post, a graphic (`graphics-designer`, `flowchart`), a proof post, an opinion post, a short-form episode (`shortform-platform-copy`, `instagram-planner`) or a micro post through `x-planner`. No: the backlog. `repurpose-content` helps with the split.
+Return one paste-ready draft, brief source notes and any material uncertainty. Offer alternate hooks only when useful or requested. Keep measurements, process commentary and reasoning outside the copy.
 
-## Stage 6: Schedule
+When saving to Notion is requested, follow `strategy/notion-schema.md`, fetch the configured destination and use `templates/notion-content.md`. Set Status to Creating, one Pillar and the selected Platform. Add a Publish date only if a date is agreed. Check for the existing card before creating another. If Notion is unconfigured, deliver in chat and state it was not saved. Never silently use another board.
 
-Queue each piece on its date only on the author's go: OXYGEN Publishing (`oxygen-linkedin-marketing`) or the platform's own scheduler. The newsletter stays a draft in the email tool, checked with its preview, until approved. If the scheduler does not support native X Articles, hand over the draft and assets for the X editor. Keep each status truthful: in progress until it is live. Keep 1 LinkedIn post a day; idea posts fill open slots, never a second post.
+When the author asks to schedule the same piece on LinkedIn and other platforms through OXYGEN Publishing (`oxygen-linkedin-marketing`), it is 1 post with 1 channel per platform, never separate posts: create the LinkedIn channel with the publish time, then add each other platform to the same post with its own copy and media. A grouped post has 1 publish time for every channel, so choose it for LinkedIn first (the author's usual posting time). Every channel stays unapproved until the author approves it. Short videos follow the same rule in `shortform-platform-copy`. Writing or saving a draft does not authorize publishing, scheduling, comments or messages.
 
-## Stage 7: Convert
-
-Impressions alone do not pay. Every engager becomes a signal, the right ones a conversation.
-
-- Collect engagement with OXYGEN's Profile Watcher (`guides/profile-watcher.md`) and qualify company and person fit separately (`guides/qualification.md`).
-- People who commented the keyword on a resource post get the resource by DM and nothing else: `lead-magnet-delivery`.
-- Fitting engagers get a capped, reply-stopped warm sequence (`oxygen-sequencer`) that asks what they are working on.
-- Replies: `linkedin-unibox-reply` drafts, the author sends (`oxygen-unibox`, `guides/dm-conversion.md`). Answer an objection with the chapter that answers it: the full YouTube URL plus `&t=<seconds>s`.
-- No new workflow, cohort or send without the author's go.
-
-## Stage 8: Close
-
-Run `content-review` on the released pieces: the evidence, audience and funnel fit, product outcomes and production effort. Mark missing data explicitly and bring the review's selected experiment back into stage 0.
-
-Mark each piece published as it goes live. Once the video is public, archive the final file, thumbnails, upload note and raw recording where the author keeps finished work. Rank the week's pieces, including older ones still running. The top 1 or 2 are candidates for a repost on the other platform (a LinkedIn winner to X through `x-planner`, an X winner to LinkedIn) and for the next video. Customer wins go into the next brief only with permission and cleared numbers. Bring the winners and the best questions to the author with the ask for next week's idea; the idea stays theirs. Record results, replies and time spent in the brief and `log.md`.
-
-## Hand-off
-
-After each stage, tell the author the file, card or ID and the next stage. Keep the brief current: titles, description, thumbnail files, dates and links.
+For a requested voice refresh, fetch the author's current profile activity, filter by their author identity, deduplicate and select the newest requested count by date. Keep only the author's outer text for a commented repost. Add a new dated raw folder, then update the voice synthesis; never rewrite old raw evidence. Do not refetch the whole corpus for every ordinary draft.
