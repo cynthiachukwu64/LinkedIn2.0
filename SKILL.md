@@ -1,35 +1,31 @@
 ---
-name: oxygen-linkedin-marketing
-description: Run OXYGEN LinkedIn content and warm-signal motions through Posts, Publishing, Signals, Tables and bounded Sequences.
+name: week-posts
+description: Plan and draft a week of content using the author's configured pillars, source material, voice, cadence and optional Notion board.
 ---
 
-# Connect content to a useful next step
+Workspace: all context paths below (identity, audience, strategy, voice, brand, raw, output, index, log, workspace preferences and context scripts) resolve from `context/` in the kit root. Read both the root `AGENTS.md` and `context/AGENTS.md`. Skill-local `references/` and flowchart `scripts/` resolve from this skill directory.
 
-Read the author's context and [the runtime contract](../../guides/oxygen.md). Use `linkedin-copywriter` for the actual grounded draft; this skill handles native delivery and engagement workflows.
 
-For the bundled content-to-pipeline setup, read [the LinkedIn kit](../../README.md). It links the author's scaffold, Notion board, native watcher, qualification template, DM framework and downloadable funnel.
+# Plan the week
 
-| Work | Native surface |
-|---|---|
-| Draft artifact and owned post data | Posts |
-| Review, schedule and broadcast delivery | Publishing |
-| Durable viewers, followers, connections and engagement | Signals |
-| Working qualification/enrichment rows | Tables |
-| New DM and warm follow-up cadence | Sequences |
-| Existing-thread reply | Messages / Unibox |
+Read `AGENTS.md`, `index.md`, the relevant identity and audience pages, `identity/proof.md`, strategy/goals.md, strategy/pillars.md, strategy/funnel.md and voice/linkedin-voice.md. Read local preferences if present. When the context also holds the author's verbatim words, a story bank or a page on what performs on their account, read those too; personal stories come only from material marked public or approved by the author.
 
-For daily engagers of named public LinkedIn profiles, prefer the native one-table [Profile Watcher](../../guides/profile-watcher.md). Get real profile URLs, preview the current configuration and per-cycle credit cap, and preserve the returned hash. Creating or resuming it starts paid recurring collection; it is not the disabled three-table blueprint. Keep a stable create request ID across ambiguous retries.
+## Choose the dates and material
 
-Add [qualification](../../guides/qualification.md) only after inspecting the actual table columns and the user's company/persona rubric. The bundled prompt reads existing evidence and has a separate paid AI run. Calibrate a bounded sample before auto-run. Hold missing required enrichment, keep company and person fit independent, and retain the exact engager's source-post attribution. Watcher collection, qualification, resource delivery and Sequence enrollment are separate operations; do not imply one automatically performs the next.
+Use the requested dates, time zone, platform and cadence. Do not inherit a particular founder's weekdays or a fixed four-post schedule. If the user wants a dated plan and the time zone or cadence is unknown, ask for those choices together. An undated draft batch can proceed without them.
 
-Discover the chosen motion with `oxygen capabilities search "LinkedIn content and warm engagement" --json`, then hydrate only its commands. Public/third-party research uses the current native public-research catalog where available; connected-account actions have their own limits and scope. Do not silently substitute another provider.
+Read the configured Notion taxonomy, topic page-body subtopics, recent published content and future cards when available. Otherwise use the local strategy and supplied history. Do not claim recent topics are unused when history is inaccessible.
 
-For a lead-magnet post, verify the resource URL and promise. Inspect the exact author/account, copy, media and schedule before requested publication. Record the Post and Publishing IDs and read back delivery state.
+Select distinct source-backed angles and an appropriate pillar mix. One per pillar is a useful option, not a mandate. Avoid repeating a recent idea unless the new post has a clear new contribution. Pick one pillar, topic, subtopic and funnel job for each piece. Do not silently create a new taxonomy to fill a slot.
 
-For comment-to-resource or network capture, inspect the capture window, dedupe keys, pagination and freshness. Separate capture from auto-enrollment. A standing outreach grant must specify the eligible cohort, destination Sequence, limits and stop conditions. Engagement alone does not establish fit or permission for broader outreach.
+If key material is missing, complete the supported part of the plan and identify the source needed for the rest. Do not fabricate posts to hit a count.
 
-Owned-post public comments belong to the Publishing community queue. Check its freshness before trusting an empty queue. Use the native reply preview and content-bound approval action; do not manufacture approval or retry an unknown external effect.
+## Draft and save
 
-For analytics, inspect current owned-post summary/detail commands. Read coverage and freshness alongside totals; null means unavailable. Preserve source/post/event IDs through qualification and Sequence results. Monitoring belongs to hosted subscriptions or Workflows.
+Use the local `linkedin-copywriter` skill for LinkedIn pieces. Other platforms use the configured format and voice rules. Keep proof and conversion targets grounded.
 
-Return the draft/published state, resource URL, captured/qualified/held counts where available, and native object links. Avoid equating post reach with attributable pipeline.
+A request to draft a week into the board authorizes creating draft cards in the configured board. Follow `strategy/notion-schema.md`; query existing dates and titles first. Use Status = Creating, one Pillar value, Platform, planned Publish date and one paste-ready text code block in each card. After an ambiguous result, query before retrying.
+
+Without Notion, return the plan and drafts in chat. Do not start a local posts database or pretend cards were saved.
+
+Report date, pillar, topic, funnel job and card link where created. State which content is still waiting on input. Log the run without duplicating post copy. A planned date is not a scheduled publishing action.
